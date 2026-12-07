@@ -1,0 +1,254 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "Searle： Philosophy of Language, lecture 1",
+  "video_id": "Uk5pIzCNOzU",
+  "dauer_s": 4027,
+  "datei": "vortraege/001-searle-philosophy-of-language-lecture-1.md",
+  "rohdaten": "rohdaten/001-searle-philosophy-of-language-lecture-1.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "Searle： Philosophy of Language, lecture 2",
+  "video_id": "P8rBECMnNAk",
+  "dauer_s": 4734,
+  "datei": "vortraege/002-searle-philosophy-of-language-lecture-2.md",
+  "rohdaten": "rohdaten/002-searle-philosophy-of-language-lecture-2.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "Searle： Philosophy of Language, lecture 3",
+  "video_id": "QCcSM7wPwbY",
+  "dauer_s": 4412,
+  "datei": "vortraege/003-searle-philosophy-of-language-lecture-3.md",
+  "rohdaten": "rohdaten/003-searle-philosophy-of-language-lecture-3.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "Searle： Philosophy of Language, lecture 4",
+  "video_id": "dvgvMUGhK4A",
+  "dauer_s": 4719,
+  "datei": "vortraege/004-searle-philosophy-of-language-lecture-4.md",
+  "rohdaten": "rohdaten/004-searle-philosophy-of-language-lecture-4.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "Searle： Philosophy of Language, lecture 5",
+  "video_id": "TJcxwk9PJ9Q",
+  "dauer_s": 4581,
+  "datei": "vortraege/005-searle-philosophy-of-language-lecture-5.md",
+  "rohdaten": "rohdaten/005-searle-philosophy-of-language-lecture-5.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "Searle： Philosophy of Language, lecture 6",
+  "video_id": "vbwAzu8k76c",
+  "dauer_s": 4656,
+  "datei": "vortraege/006-searle-philosophy-of-language-lecture-6.md",
+  "rohdaten": "rohdaten/006-searle-philosophy-of-language-lecture-6.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "Searle： Philosophy of Language, lecture 7",
+  "video_id": "uLFX2kPzj6E",
+  "dauer_s": 4621,
+  "datei": "vortraege/007-searle-philosophy-of-language-lecture-7.md",
+  "rohdaten": "rohdaten/007-searle-philosophy-of-language-lecture-7.json",
+  "sammeldatei": "lesen/001-007.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "Searle： Philosophy of Language, lecture 8",
+  "video_id": "5b5V-ZXg_EI",
+  "dauer_s": 4517,
+  "datei": "vortraege/008-searle-philosophy-of-language-lecture-8.md",
+  "rohdaten": "rohdaten/008-searle-philosophy-of-language-lecture-8.json",
+  "sammeldatei": "lesen/008-014.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "Searle： Philosophy of Language, lecture 9",
+  "video_id": "TsDCty_siBQ",
+  "dauer_s": 4527,
+  "datei": "vortraege/009-searle-philosophy-of-language-lecture-9.md",
+  "rohdaten": "rohdaten/009-searle-philosophy-of-language-lecture-9.json",
+  "sammeldatei": "lesen/008-014.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "Searle： Philosophy of Language, lecture 10",
+  "video_id": "WVnZo3QCWtM",
+  "dauer_s": 4790,
+  "datei": "vortraege/010-searle-philosophy-of-language-lecture-10.md",
+  "rohdaten": "rohdaten/010-searle-philosophy-of-language-lecture-10.json",
+  "sammeldatei": "lesen/008-014.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "Searle： Philosophy of Language, lecture 11",
+  "video_id": "W1KFqkuYaNU",
+  "dauer_s": 4521,
+  "datei": "vortraege/011-searle-philosophy-of-language-lecture-11.md",
+  "rohdaten": "rohdaten/011-searle-philosophy-of-language-lecture-11.json",
+  "sammeldatei": "lesen/008-014.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "Searle： Philosophy of Language, lecture 12",
+  "video_id": "Rbthpbs6PJI",
+  "dauer_s": 4605,
+  "datei": "vortraege/012-searle-philosophy-of-language-lecture-12.md",
+  "rohdaten": "rohdaten/012-searle-philosophy-of-language-lecture-12.json",
+  "sammeldatei": "lesen/008-014.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "Searle： Philosophy of Language, lecture 13",
+  "video_id": "6ABZV97g6W8",
+  "dauer_s": 4481,
+  "datei": "vortraege/013-searle-philosophy-of-language-lecture-13.md",
+  "rohdaten": "rohdaten/013-searle-philosophy-of-language-lecture-13.json",
+  "sammeldatei": "lesen/008-014.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "Searle： Philosophy of Language, lecture 14",
+  "video_id": "6YYXCWJIXi4",
+  "dauer_s": 4578,
+  "datei": "vortraege/014-searle-philosophy-of-language-lecture-14.md",
+  "rohdaten": "rohdaten/014-searle-philosophy-of-language-lecture-14.json",
+  "sammeldatei": "lesen/008-014.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "Searle： Philosophy of Language, lecture 15",
+  "video_id": "raFhligxPRM",
+  "dauer_s": 4637,
+  "datei": "vortraege/015-searle-philosophy-of-language-lecture-15.md",
+  "rohdaten": "rohdaten/015-searle-philosophy-of-language-lecture-15.json",
+  "sammeldatei": "lesen/015-021.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "Searle： Philosophy of Language, lecture 16",
+  "video_id": "MEYPh33inz8",
+  "dauer_s": 4542,
+  "datei": "vortraege/016-searle-philosophy-of-language-lecture-16.md",
+  "rohdaten": "rohdaten/016-searle-philosophy-of-language-lecture-16.json",
+  "sammeldatei": "lesen/015-021.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "Searle： Philosophy of Language, lecture 17",
+  "video_id": "J_DBhinx67I",
+  "dauer_s": 4389,
+  "datei": "vortraege/017-searle-philosophy-of-language-lecture-17.md",
+  "rohdaten": "rohdaten/017-searle-philosophy-of-language-lecture-17.json",
+  "sammeldatei": "lesen/015-021.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "Searle： Philosophy of Language, lecture 18",
+  "video_id": "jHb52-PpYAo",
+  "dauer_s": 4696,
+  "datei": "vortraege/018-searle-philosophy-of-language-lecture-18.md",
+  "rohdaten": "rohdaten/018-searle-philosophy-of-language-lecture-18.json",
+  "sammeldatei": "lesen/015-021.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "Searle： Philosophy of Language, lecture 19",
+  "video_id": "bK2Ttbg5Y5U",
+  "dauer_s": 4414,
+  "datei": "vortraege/019-searle-philosophy-of-language-lecture-19.md",
+  "rohdaten": "rohdaten/019-searle-philosophy-of-language-lecture-19.json",
+  "sammeldatei": "lesen/015-021.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "Searle： Philosophy of Language, lecture 20",
+  "video_id": "iE4NJD2h1J4",
+  "dauer_s": 4570,
+  "datei": "vortraege/020-searle-philosophy-of-language-lecture-20.md",
+  "rohdaten": "rohdaten/020-searle-philosophy-of-language-lecture-20.json",
+  "sammeldatei": "lesen/015-021.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "Searle： Philosophy of Language, lecture 21",
+  "video_id": "z_ewYMD4t-8",
+  "dauer_s": 4517,
+  "datei": "vortraege/021-searle-philosophy-of-language-lecture-21.md",
+  "rohdaten": "rohdaten/021-searle-philosophy-of-language-lecture-21.json",
+  "sammeldatei": "lesen/015-021.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "Searle： Philosophy of Language, lecture 22",
+  "video_id": "KX1XbfX40jk",
+  "dauer_s": 4386,
+  "datei": "vortraege/022-searle-philosophy-of-language-lecture-22.md",
+  "rohdaten": "rohdaten/022-searle-philosophy-of-language-lecture-22.json",
+  "sammeldatei": "lesen/022-028.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "Searle： Philosophy of Language, lecture 23",
+  "video_id": "2jYpBNLYIbo",
+  "dauer_s": 4609,
+  "datei": "vortraege/023-searle-philosophy-of-language-lecture-23.md",
+  "rohdaten": "rohdaten/023-searle-philosophy-of-language-lecture-23.json",
+  "sammeldatei": "lesen/022-028.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "Searle： Philosophy of Language, lecture 24",
+  "video_id": "5nvXGSeS1z8",
+  "dauer_s": 4628,
+  "datei": "vortraege/024-searle-philosophy-of-language-lecture-24.md",
+  "rohdaten": "rohdaten/024-searle-philosophy-of-language-lecture-24.json",
+  "sammeldatei": "lesen/022-028.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "Searle： Philosophy of Language, lecture 25",
+  "video_id": "U-ltWldOVM0",
+  "dauer_s": 4580,
+  "datei": "vortraege/025-searle-philosophy-of-language-lecture-25.md",
+  "rohdaten": "rohdaten/025-searle-philosophy-of-language-lecture-25.json",
+  "sammeldatei": "lesen/022-028.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "Searle： Philosophy of Language, lecture 26",
+  "video_id": "AdgXI58V4js",
+  "dauer_s": 4081,
+  "datei": "vortraege/026-searle-philosophy-of-language-lecture-26.md",
+  "rohdaten": "rohdaten/026-searle-philosophy-of-language-lecture-26.json",
+  "sammeldatei": "lesen/022-028.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "Searle： Philosophy of Language, lecture 27",
+  "video_id": "GhyNp6nYI5U",
+  "dauer_s": 4170,
+  "datei": "vortraege/027-searle-philosophy-of-language-lecture-27.md",
+  "rohdaten": "rohdaten/027-searle-philosophy-of-language-lecture-27.json",
+  "sammeldatei": "lesen/022-028.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "Searle： Philosophy of Language, lecture 28",
+  "video_id": "tU9DRQGSOnk",
+  "dauer_s": 4134,
+  "datei": "vortraege/028-searle-philosophy-of-language-lecture-28.md",
+  "rohdaten": "rohdaten/028-searle-philosophy-of-language-lecture-28.json",
+  "sammeldatei": "lesen/022-028.md"
+ }
+]
